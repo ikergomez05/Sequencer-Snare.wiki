@@ -1,1 +1,3 @@
-Erica Synths, in collaboration with engineer Moritz Klein, has developed a series of educational DIY (Do It Yourself) synthesizer kits under the brand mki x es.EDU. These kits are designed to teach individuals with little to no prior experience how to design analog synthesizer circuits from scratch. Each kit includes not only the necessary components to assemble a module but also a detailed manual that explains the circuit design process step by step and the fundamental principles of sound synthesis.
+Welcome to the wiki! Here you will find all the information you need to know about our project. Choose the page you want to visit from the sidebar.
+
+![Eurorack](https://www.ericasynths.lv/media/Edu_DIY_System-1.jpg)
