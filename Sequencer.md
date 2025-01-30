@@ -1,10 +1,9 @@
+What is a sequencer?
+---
 The sequencer is a module that organizes and plays musical or rhythmic patterns. It lets you program which sounds or notes are played, in what order, and at what rhythm. It’s essential in electronic music for creating loops and repetitive patterns.
 
 Here's a demo of how it works:
 ***inserta vídeo de sequencer funcionando***
-
-This is the final scheme:
-![Sequencer scheme](https://i.imgur.com/2kgmrIX.jpeg)
 
 Each step explains what functionalities there are and how they work:
 
@@ -34,3 +33,8 @@ Step 8 - The gate output
 
 Step 9 - The failsafe gate output
 ---
+
+Final scheme
+---
+This is the final scheme:
+![Sequencer scheme](https://i.imgur.com/2kgmrIX.jpeg)
