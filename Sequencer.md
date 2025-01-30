@@ -3,9 +3,59 @@ What is a sequencer?
 The sequencer is a module that organizes and plays musical or rhythmic patterns. It lets you program which sounds or notes are played, in what order, and at what rhythm. It’s essential in electronic music for creating loops and repetitive patterns.
 
 Here's a demo of how it works:
-***inserta vídeo de sequencer funcionando***
+**inserta vídeo de sequencer funcionando**
 
 Each step explains what functionalities there are and how they work.
+
+What material do I need?
+---
+**Resistors:**
+- 100k (14 units)
+- 68k
+- 51k
+- 47k
+- 18k
+- 6k8
+- 4k7
+- 1k (7 units)
+- 200
+- 10 (2 units)
+
+**Capacitors:**
+- 47µF electrolytic (2 units)
+- 1µF 1J/film
+- 100nF 104/ceramic (5 units)
+- 1nF 102/ceramic
+
+**Diodes:**
+- SB140 schottky (2 units)
+- 1N4148 signal (15 units)
+
+**Transistors:**
+- 2N3904 NPN (5 units)
+- BC547 NPN²
+
+**Potentiometers:**
+- 250k B254
+- 100k B104 (5 units)
+
+**Switches:**
+- Single pole, double throw (5 units)
+- Single pole, triple throw
+
+**LEDs:**
+- 3mm red (5 units)
+
+**Jack sockets:**
+- Switched mono black (5 units)
+
+**Chips:**
+- TL074 quad op amp
+- CD4017 decade counter
+
+**Trimmer potentiometers:**
+- 5k
+- 2k (2 units)
 
 Step 1 - Counting with chips
 ---
