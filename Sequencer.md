@@ -9,6 +9,9 @@ Each step explains what functionalities there are and how they work:
 
 Step 1 - Counting with chips
 ---
+This chip is capable of counting from 1 to 10. We will use it to light up the LEDs sequentially. However, it is not doing anything, because we need a clock that tells the chip the speed at which it will count. We'll take care of that in step 2.
+
+![Step1](https://i.imgur.com/TStDM9W.png)
 
 Step 2 - The clock generator
 ---
