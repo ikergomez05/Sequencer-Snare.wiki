@@ -59,6 +59,7 @@ What material do I need?
 
 Step 1 - Drum oscillator
 ---
+![Step 1 - Drum oscillator](https://i.imgur.com/037d3jK.png)
 
 Step 2 - Attack stage
 ---
