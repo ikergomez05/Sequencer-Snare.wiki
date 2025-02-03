@@ -4,7 +4,7 @@ The sequencer is a module that organizes and plays musical or rhythmic patterns.
 
 <img src="https://www.ericasynths.lv/media/Edu_DIY_SEQ.jpg" alt="Sequencer" width="300">
 
-You can watch demo of how it works [here](https://youtube.com/clip/Ugkxcvpmldr7Lsn0G9XOsbCPbDCigLFHt10a?feature=shared).
+You can watch a demonstration of how it works [here](https://youtube.com/clip/Ugkxcvpmldr7Lsn0G9XOsbCPbDCigLFHt10a?feature=shared).
 
 Each step explains what functionalities there are and how they work.
 
