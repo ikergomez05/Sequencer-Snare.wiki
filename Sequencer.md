@@ -108,7 +108,7 @@ The new gate output is responsible for generating voltage signals that change fr
 
 Step 9 - The failsafe gate output
 ---
-In this step, the voltage range of the gate output should be a normal. The sequencer is finally complete!
+In this step, the voltage range of the gate output should be normal. The sequencer is finally complete!
 
 <img src="https://i.imgur.com/L5iXqi6.png" alt="Step9" width="500">
 
