@@ -71,24 +71,31 @@ Step 3 - Noise generator
 
 Step 4 - Swing type VCA
 ---
+![Step 4 - Swing type VCA](https://i.imgur.com/xtfdpVq.png)
 
 Step 5 - Noise envelope
 ---
+![Step 5 - Noise envelope](https://i.imgur.com/hrtWajS.png)
 
 Step 6 - High pass filter
 ---
+![Step 6 - High pass filter](https://i.imgur.com/IvBnazz.png)
 
 Step 7 - Mixing
 ---
+![Step 7 - Mixing](https://i.imgur.com/tXzJVis.png)
 
 Step 8 - Pitch CV
 ---
+![Step 8 - Pitch CV](https://i.imgur.com/CxYx3BT.png)
 
 Step 9 - Snappy CV
 ---
+![Step 9 - Snappy CV](https://i.imgur.com/xhoVHq5.png)
 
 Final scheme
 ---
+
 Here is the final schematic which includes the power connector, jack connectors, etc...:
 
 ![Snare Drum scheme](https://i.imgur.com/RDL6hMU.jpeg)
