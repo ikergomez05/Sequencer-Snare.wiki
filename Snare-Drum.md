@@ -2,8 +2,9 @@ What is a snare drum?
 ---
 A Snare Drum in a synthesizer is a synthesized version of the acoustic snare drum, commonly used in electronic music, drum machines, and synthesizers. Instead of relying on physical drumheads and snares, it is generated through electronic sound synthesis techniques.
 
-Here's a demo of how it works:
-**inserta vídeo de snare drum funcionando**
+<img src="https://www.ericasynths.lv/media/snaredrumwebshop.jpeg" alt="Snare Drum" width="300">
+
+You can watch demo of how it works [here](https://youtube.com/clip/UgkxeB1bHYK2x9nUpuXjoh1V8cSyd376LkRD?feature=shared).
 
 Each step explains what functionalities there are and how they work.
 
@@ -59,39 +60,39 @@ What material do I need?
 
 Step 1 - Drum oscillator
 ---
-![Step 1 - Drum oscillator](https://i.imgur.com/037d3jK.png)
+<img src="https://i.imgur.com/037d3jK.png" alt="Step 1 - Drum oscillator" width="500">
 
 Step 2 - Attack stage
 ---
-![Step 2 - Attack stage](https://i.imgur.com/y2Z6xxt.png)
+<img src="https://i.imgur.com/y2Z6xxt.png" alt="Step 2 - Attack stage" width="500">
 
 Step 3 - Noise generator
 ---
-![Step 3 - Noise generator](https://i.imgur.com/vtEFXA5.png)
+<img src="https://i.imgur.com/vtEFXA5.png" alt="Step 3 - Noise generator" width="500">
 
 Step 4 - Swing type VCA
 ---
-![Step 4 - Swing type VCA](https://i.imgur.com/xtfdpVq.png)
+<img src="https://i.imgur.com/xtfdpVq.png" alt="Step 4 - Swing type VCA" width="500">
 
 Step 5 - Noise envelope
 ---
-![Step 5 - Noise envelope](https://i.imgur.com/hrtWajS.png)
+<img src="https://i.imgur.com/hrtWajS.png" alt="Step 5 - Noise envelope" width="500">
 
 Step 6 - High pass filter
 ---
-![Step 6 - High pass filter](https://i.imgur.com/IvBnazz.png)
+<img src="https://i.imgur.com/IvBnazz.png" alt="Step 6 - High pass filter" width="500">
 
 Step 7 - Mixing
 ---
-![Step 7 - Mixing](https://i.imgur.com/tXzJVis.png)
+<img src="https://i.imgur.com/tXzJVis.png" alt="Step 7 - Mixing" width="500">
 
 Step 8 - Pitch CV
 ---
-![Step 8 - Pitch CV](https://i.imgur.com/CxYx3BT.png)
+<img src="https://i.imgur.com/CxYx3BT.png" alt="Step 8 - Pitch CV" width="500">
 
 Step 9 - Snappy CV
 ---
-![Step 9 - Snappy CV](https://i.imgur.com/xhoVHq5.png)
+<img src="https://i.imgur.com/xhoVHq5.png" alt="Step 9 - Snappy CV" width="500">
 
 Final scheme
 ---
