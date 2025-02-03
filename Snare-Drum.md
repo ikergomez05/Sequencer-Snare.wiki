@@ -63,9 +63,11 @@ Step 1 - Drum oscillator
 
 Step 2 - Attack stage
 ---
+![Step 2 - Attack stage](https://i.imgur.com/y2Z6xxt.png)
 
 Step 3 - Noise generator
 ---
+![Step 3 - Noise generator](https://i.imgur.com/vtEFXA5.png)
 
 Step 4 - Swing type VCA
 ---
