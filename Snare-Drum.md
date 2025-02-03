@@ -4,7 +4,7 @@ A Snare Drum in a synthesizer is a synthesized version of the acoustic snare dru
 
 <img src="https://www.ericasynths.lv/media/snaredrumwebshop.jpeg" alt="Snare Drum" width="300">
 
-You can watch demo of how it works [here](https://youtube.com/clip/UgkxeB1bHYK2x9nUpuXjoh1V8cSyd376LkRD?feature=shared).
+You can watch a demonstration of how it works [here](https://youtube.com/clip/UgkxeB1bHYK2x9nUpuXjoh1V8cSyd376LkRD?feature=shared).
 
 Each step explains what functionalities there are and how they work.
 
