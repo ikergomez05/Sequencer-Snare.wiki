@@ -2,8 +2,9 @@ What is a sequencer?
 ---
 The sequencer is a module that organizes and plays musical or rhythmic patterns. It lets you program which sounds or notes are played, in what order, and at what rhythm. It’s essential in electronic music for creating loops and repetitive patterns.
 
-Here's a demo of how it works:
-**inserta vídeo de sequencer funcionando**
+<img src="https://www.ericasynths.lv/media/Edu_DIY_SEQ.jpg" alt="Sequencer" width="300">
+
+You can watch demo of how it works [here](https://youtube.com/clip/Ugkxcvpmldr7Lsn0G9XOsbCPbDCigLFHt10a?feature=shared).
 
 Each step explains what functionalities there are and how they work.
 
