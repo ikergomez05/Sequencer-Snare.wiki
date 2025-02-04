@@ -58,6 +58,11 @@ What material do I need?
 - 5k
 - 2k (2 units)
 
+Software installation
+---
+To design the schematics and PCBs, you will need to purchase and install the "[Proteus 8 Professional](https://www.labcenter.com/)" software.
+<img src="https://edasim.com/wp-content/uploads/2020/06/edasim-integrating-ideas-logo-proteus.png" alt="Proteus" width="500">
+
 Step 1 - Counting with chips
 ---
 This chip is capable of counting from 1 to 10. We will use it to light up the LEDs sequentially. However, it is not doing anything, because we need a clock that tells the chip the speed at which it will count. We'll take care of that in step 2.
