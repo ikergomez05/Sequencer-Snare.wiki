@@ -10,7 +10,7 @@ To design the top plates with accurate measurements, you will need to install th
 
 <img src="https://www.qcad.org/images/logo_qcad_org_001_high_res.png" alt="QCAD" width="500">
 
-To prepare the top plate designs for printing, you will need to purchase the subscription and install "[Adobe Illustrator](https://www.adobe.com/es/products/illustrator/campaign/pricing.html)" software.
+To prepare the top plate designs for printing, you will need to purchase the subscription and install "[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)" software.
 
 <img src="https://financesonline.com/uploads/2017/10/illustrator-full-logo.png" alt="Illustrator" width="500">
 
