@@ -35,6 +35,3 @@ Prepare for printing
 Open the PDF with Adobe Illustrator software, and adapt the thickness of the lines according to the silk screen printing machine you have. When you're done, export it as PDF again.
 
 <img src="https://i.imgur.com/Z4WmW23.png" alt="Sequencer-Illustrator" width="400"> <img src="https://i.imgur.com/EDPPC1T.png" alt="Snare-Illustrator" width="400">
-
-Final steps
----
