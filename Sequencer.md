@@ -98,6 +98,9 @@ Step 2 - The clock generator
 ---
 With the help of an op-amp, we created the clock generator we were missing. We have also used a potentiometer to regulate the speed. However, when the counter reaches 5, the LEDs stay off for a while, because the chip is counting to 10. We'll make the counter only count to 5 in step 3. Also, LEDs illuminate with low intensity. We'll fix this later.
 
+> [!CAUTION]
+> Make sure that the TL074 chip is in the correct orientation and powered correctly. Reversing the power connections will cause it to overheat and burn, leaving it unusable!
+
 <img src="https://i.imgur.com/eImcfjN.png" alt="Step2" width="500">
 
 Step 3 - Resetting the loop
