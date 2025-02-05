@@ -14,7 +14,7 @@ To prepare the top plate designs for printing, you will need to purchase the sub
 
 <img src="https://financesonline.com/uploads/2017/10/illustrator-full-logo.png" alt="Illustrator" width="500">
 
-Start design and get measurements
+Design and measurements
 ---
 > [!IMPORTANT]
 > Before proceeding, you must have at least one PCB designed. If not, go to page [Sequencer](https://github.com/ikergomez05/Sequencer-Snare/wiki/Sequencer) or [Snare Drum](https://github.com/ikergomez05/Sequencer-Snare/wiki/Snare-Drum).
@@ -30,7 +30,7 @@ Open the QCAD software and create a new project. Start by choosing the size of t
 
 <img src="https://i.imgur.com/WEOCw4G.png" alt="QCAD-design" width="400">
 
-Prepare for printing
+Preparing for printing
 ---
 Open the PDF with Adobe Illustrator software, and adapt the thickness of the lines according to the silk screen printing machine you have. When you're done, export it as PDF again.
 
