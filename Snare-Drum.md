@@ -61,6 +61,7 @@ What material do I need?
 Software installation
 ---
 To design the schematics and PCBs, you will need to purchase and install the "[Proteus 8 Professional](https://www.labcenter.com/)" software.
+
 <img src="https://edasim.com/wp-content/uploads/2020/06/edasim-integrating-ideas-logo-proteus.png" alt="Proteus" width="500">
 
 Preparing devices
