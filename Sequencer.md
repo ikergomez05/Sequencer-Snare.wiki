@@ -63,6 +63,31 @@ Software installation
 To design the schematics and PCBs, you will need to purchase and install the "[Proteus 8 Professional](https://www.labcenter.com/)" software.
 <img src="https://edasim.com/wp-content/uploads/2020/06/edasim-integrating-ideas-logo-proteus.png" alt="Proteus" width="500">
 
+Preparing devices
+---
+After creating a new project, add all the devices you'll need to make the full schematic. You can do this by pressing P in the left sidebar.
+
+<img src="https://i.imgur.com/ZWksKPV.png" alt="AddDevice" width="200">
+
+You'll need these devices in the sequencer:
+- 1N4148
+- 2N3904
+- 4017
+- BC548
+- CAP
+- CAP-ELEC
+- CONN-SIL3
+- CONN-SIL10
+- DIODE
+- LED-RED
+- PIN
+- POT-HG
+- RES
+- SW-ROT-3
+- SW-SPDT-MOM
+- SWITCH
+- TL074
+
 Step 1 - Counting with chips
 ---
 This chip is capable of counting from 1 to 10. We will use it to light up the LEDs sequentially. However, it is not doing anything, because we need a clock that tells the chip the speed at which it will count. We'll take care of that in step 2.
@@ -122,3 +147,21 @@ Final scheme
 Here is the final schematic which includes the power connector, jack connectors, etc...:
 
 ![Sequencer scheme](https://i.imgur.com/2kgmrIX.jpeg)
+
+Downloading custom library
+---
+> [!NOTE]
+> This library contains everything you need for all modules. If you already have it downloaded and installed, you can skip this step.
+
+The default libraries don't contain all the necessary elements, so we've decided to create one.
+
+- Download the library from our repository [here](https://github.com/ikergomez05/Sequencer-Snare/tree/main/Library).
+- Move the files to the software's libraries folder. If you have installed the software in the default location, it will be located here:
+  ```shell
+  C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\LIBRARY
+  ```
+
+Designing PCB
+---
+Now design the PCB. It can be as you want, although later you will have to respect the positions of the exterior elements when designing the top plate.
+<img src="https://i.imgur.com/14bnVVN.png" alt="SequencerPCB" width="500">
