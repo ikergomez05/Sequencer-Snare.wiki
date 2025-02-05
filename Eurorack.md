@@ -16,16 +16,25 @@ To prepare the top plate designs for printing, you will need to purchase the sub
 
 Start design and get measurements
 ---
+> [!IMPORTANT]
+> Before proceeding, you must have at least one PCB designed. If not, go to page [Sequencer](https://github.com/ikergomez05/Sequencer-Snare/wiki/Sequencer) or [Snare Drum](https://github.com/ikergomez05/Sequencer-Snare/wiki/Snare-Drum).
+
 Before we start designing the top board, we need to get the measurements of the PCB. We need the positions of the potentiometers, Jack sockets, etc.
 
 <img src="https://i.imgur.com/3Cpv7TR.png" alt="PCB-measurement" width="400">
 
-Place these elements in their respective positions and assign the names to each one. Then, it would be time to create your own design. It can be however you want!
+Open the QCAD software and create a new project. Start by choosing the size of the top plate. We have made it 1mm larger on each side, but you can make a different size depending on your needs. Place the holes of the previously mentioned elements in their respective positions and assign the names to each one. Then, it would be time to create your own design. It can be however you want! When you're done, export it as PDF.
+
+> [!NOTE]
+> If you use the free version of QCAD, the PDF files you export will come out with a watermark or with several random lines. This does not matter, since when you open it with Adobe Illustrator, this can be easily removed.
 
 <img src="https://i.imgur.com/WEOCw4G.png" alt="QCAD-design" width="400">
 
 Prepare for printing
 ---
+Open the PDF with Adobe Illustrator software, and adapt the thickness of the lines according to the silk screen printing machine you have. When you're done, export it as PDF again.
+
+<img src="https://i.imgur.com/Z4WmW23.png" alt="Sequencer-Illustrator" width="400"> <img src="https://i.imgur.com/EDPPC1T.png" alt="Snare-Illustrator" width="400">
 
 Final steps
 ---
