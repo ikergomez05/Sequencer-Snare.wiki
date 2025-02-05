@@ -12,7 +12,7 @@ To design the top plates with accurate measurements, you will need to install th
 
 To prepare the top plate designs for printing, you will need to purchase the subscription and install "[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)" software.
 
-<img src="https://financesonline.com/uploads/2017/10/illustrator-full-logo.png" alt="Illustrator" width="500">
+<img src="https://financesonline.com/uploads/2017/10/illustrator-full-logo.png" alt="Illustrator" width="400">
 
 Design and measurements
 ---
