@@ -85,7 +85,7 @@ You'll need these devices in the snare drum:
 
 Step 1 - Drum oscillator
 ---
-The Drum Oscillator in the Erica Synths Snare Drum module is responsible for generating the tonal (pitched) component of the snare sound.
+The Drum Oscillator module is responsible for generating the tonal (pitched) component of the snare sound.
 
 * Defines the Snare’s Core Pitch: Produces a tuned sound that blends with the noise component.
 * Controlled by Tune Knob & Pitch CV: Allows manual and external control over pitch adjustments.
@@ -98,7 +98,7 @@ This oscillator is a key element in achieving both classic and experimental snar
 
 Step 2 - Attack stage
 ---
-The Attack Stage in the Erica Synths Snare Drum module is responsible for shaping the initial transient of the snare sound. It generates a sharp and punchy onset using a short burst of noise, enhancing the realism and impact of the snare hit.
+The Attack Stage module is responsible for shaping the initial transient of the snare sound. It generates a sharp and punchy onset using a short burst of noise, enhancing the realism and impact of the snare hit.
 
 * Sharp Transient: Ensures a quick and defined attack for a crisp snare sound.
 * Noise Burst: Adds texture and mimics the natural behavior of an acoustic snare.
@@ -111,7 +111,7 @@ This stage plays a crucial role in defining the snare’s punch and presence in 
 
 Step 3 - Noise generator
 ---
-The Noise Generator in the Erica Synths Snare Drum module is responsible for adding the essential noise component to the snare sound, mimicking the behavior of an acoustic snare drum's rattling wires.
+The Noise Generator module is responsible for adding the essential noise component to the snare sound, mimicking the behavior of an acoustic snare drum's rattling wires.
 
 * Core Function: Produces a broadband noise signal that shapes the body and texture of the snare.
 * Noise Tone Control: Adjusts the timbre, ranging from dark and deep to bright and crisp.
@@ -124,7 +124,7 @@ This element is key to crafting snare sounds that stand out in electronic and mo
 
 Step 4 - Swing type VCA
 ---
-The Swing Type VCA in the Erica Synths Snare Drum module is responsible for dynamically shaping the amplitude of the snare sound, adding movement and variation to its envelope.
+The Swing Type VCA module is responsible for dynamically shaping the amplitude of the snare sound, adding movement and variation to its envelope.
 
 * Voltage-Controlled Amplitude: Controls the loudness of the snare based on input signals.
 * Swing Characteristic: Introduces a slight variation in the envelope shape, making the snare feel more organic and dynamic.
@@ -137,7 +137,7 @@ This feature enhances the musicality of the snare drum, making it more expressiv
 
 Step 5 - Noise envelope
 ---
-The Noise Envelope in the Erica Synths Snare Drum module shapes the dynamics of the noise component, influencing how it evolves over time.
+The Noise Envelope module shapes the dynamics of the noise component, influencing how it evolves over time.
 
 * Controls the Noise Decay: Determines how quickly the noise fades after the initial attack.
 * Works with Snappy Control: Adjusts the balance between the noise and oscillator, affecting the snare’s sharpness.
@@ -150,7 +150,7 @@ This envelope is essential for defining the snare’s character, making it adapt
 
 Step 6 - High pass filter
 ---
-The High Pass Filter (HPF) in the Erica Synths Snare Drum module is responsible for shaping the tonal balance of the noise component by removing low frequencies.
+The High Pass Filter (HPF) module is responsible for shaping the tonal balance of the noise component by removing low frequencies.
 
 * Removes Low-End Rumble: Ensures a cleaner and more focused snare sound.
 * Enhances Snare Crispness: Emphasizes higher frequencies for a sharper attack.
@@ -163,7 +163,7 @@ This filter is crucial for achieving a precise and well-defined snare in electro
 
 Step 7 - Mixing
 ---
-The Mixing Stage in the Erica Synths Snare Drum module blends the different sound components to create a cohesive snare sound.
+The Mixing Stage module blends the different sound components to create a cohesive snare sound.
 
 * Combines Oscillator and Noise: Merges the tonal (oscillator) and noisy elements for a full-bodied snare.
 * Controlled by Snappy Parameter: Adjusts the balance between the sharp attack and the sustained body.
@@ -176,7 +176,7 @@ This stage is essential for shaping the final snare character, making it adaptab
 
 Step 8 - Pitch CV
 ---
-The Pitch CV input in the Erica Synths Snare Drum module allows for external control over the tuning of the drum oscillator.
+The Pitch CV input module allows for external control over the tuning of the drum oscillator.
 
 * Dynamic Pitch Modulation: Enables real-time pitch variations using external CV sources.
 * Expands Sound Design Possibilities: Allows for pitch sweeps, melodic snare hits, and creative modulation.
@@ -189,7 +189,7 @@ This feature is crucial for integrating the snare into evolving sequences and mo
 
 Step 9 - Snappy CV
 ---
-The Snappy CV input in the Erica Synths Snare Drum module provides external control over the Snappy parameter, which adjusts the balance between the oscillator and noise components.
+The Snappy CV input module provides external control over the Snappy parameter, which adjusts the balance between the oscillator and noise components.
 
 * Dynamic Snare Sharpness Control: Modulates the amount of noise in the snare attack.
 * Enables Expressive Variation: Allows automation for evolving snare textures in a sequence.
