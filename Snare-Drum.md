@@ -85,6 +85,7 @@ You'll need these devices in the snare drum:
 
 Step 1 - Drum oscillator
 ---
+This is the pitched component of the snare sound. The module allows for manual and CV-controlled tuning, enabling users to adjust the pitch to their preference. The Tune control adjusts the frequency of the drum oscillator, while the Decay control sets the length of the sound's tail. The Snappy control blends the noise and tone elements, affecting the sharpness of the snare hit. Additionally, the Noise Tone control modifies the character of the noise component, further shaping the overall timbre of the snare.
 <img src="https://i.imgur.com/037d3jK.png" alt="Step 1 - Drum oscillator" width="500">
 
 Step 2 - Attack stage
