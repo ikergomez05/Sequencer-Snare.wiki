@@ -169,4 +169,4 @@ Designing PCB
 ---
 Now design the PCB. It can be as you want, although later you will have to respect the positions of the exterior elements when designing the top plate.
 
-<img src="https://i.imgur.com/14bnVVN.png" alt="SequencerPCB" width="500">
+<img src="https://i.imgur.com/604tnYI.png" alt="SequencerPCB" width="500">
